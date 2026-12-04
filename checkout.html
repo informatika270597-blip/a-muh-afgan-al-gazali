@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Mutiara Aluminium</title>
+    <meta name="description" content="Mutiara Aluminium, toko online produk aluminium berkualitas.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="checkout">
+    <div id="navbar"></div>
+    <main>
+
+        <section class="container section">
+            <h1 class="page-title">Checkout</h1>
+            <div class="cart-layout" id="formArea">
+                <form id="formCheckout" novalidate>
+                    <label>Nama lengkap<input name="nama" autocomplete="name"><small></small></label>
+                    <label>Nomor WhatsApp<input name="hp" inputmode="tel" placeholder="08xxxxxxxxxx"><small></small></label>
+                    <label>Alamat pemasangan<textarea name="alamat" rows="3"></textarea><small></small></label>
+                    <label>Catatan (opsional)<textarea name="catatan" rows="2" placeholder="Ukuran, warna, atau permintaan lain"></textarea></label>
+                    <button class="btn btn-primary" type="submit">Konfirmasi pesanan</button>
+                </form>
+                <aside class="summary" id="ringkasan"></aside>
+            </div>
+            <div id="konfirmasi" hidden></div>
+        </section>
+    </main>
+    <div id="footer"></div>
+    <div id="toast" role="status"></div>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
